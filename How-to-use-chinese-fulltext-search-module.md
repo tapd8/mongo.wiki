@@ -3,7 +3,11 @@ tapdb's chinese fulltext search module is based on Jieba Algorithm.
 And thanks to https://github.com/yanyiwu/cppjieba, this project(licensed under MIT) implements the core algorithm.
 
 ## How to use it
-The mmseg tokenize algorithm is dictionary based. So it is necessary to provide the dictionary files.
+Please read the official mongodb's fulltext search document, which can be found here:
+https://docs.mongodb.com/manual/text-search/。 The official fts operators and aggregate-pipelines are
+all supported.
+
+The jieba tokenize algorithm is dictionary based. So it is necessary to provide the dictionary files.
 in mongod.conf, you can configure it like this:
 ```
 fts:
